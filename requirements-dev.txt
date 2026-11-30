@@ -1,0 +1,11 @@
+# Окружение для ноутбука с экспериментами (Python 3.12).
+# Зависимости Streamlit-приложения будут вынесены в requirements.txt.
+numpy==2.3.5
+pandas==2.3.3
+scikit-learn==1.9.1
+matplotlib==3.10.0
+seaborn==0.13.2
+ydata-profiling==4.18.4
+setuptools==80.10.2  # ydata-profiling импортирует pkg_resources, удалённый в setuptools 81+
+ipykernel==7.4.0
+streamlit==1.67.0
