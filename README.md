@@ -57,6 +57,8 @@
 | Файл | Назначение |
 |---|---|
 | `HW1_Regression_with_inference_base.ipynb` | Ноутбук с EDA, предобработкой и экспериментами |
+| `app.py` | Streamlit-приложение с графиками EDA, прогнозом по форме и по CSV и весами модели |
+| `requirements.txt` | Зависимости приложения |
 | `model.pickle` | Обученный Pipeline с заполнением пропусков, стандартизацией, OneHot и Ridge |
 | `cars_train_clean.csv` | Обучающая выборка после очистки |
 | `cars_sample.csv` | 20 машин из test без цены, пример входных данных для модели |
@@ -71,4 +73,8 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements-dev.txt
 ```
 
-Данные `cars_train.csv` и `cars_test.csv` ноутбук загружает из открытого репозитория курса [Murcha1990/MLDS_ML_2022](https://github.com/Murcha1990/MLDS_ML_2022/tree/main/Hometasks/HT1). Ноутбук сохраняет `model.pickle`, `cars_train_clean.csv` и `cars_sample.csv`.
+Данные `cars_train.csv` и `cars_test.csv` ноутбук загружает из открытого репозитория курса [Murcha1990/MLDS_ML_2022](https://github.com/Murcha1990/MLDS_ML_2022/tree/main/Hometasks/HT1). Ноутбук сохраняет `model.pickle`, `cars_train_clean.csv` и `cars_sample.csv`. Приложение запускается из корня репозитория.
+
+```bash
+streamlit run app.py
+```
