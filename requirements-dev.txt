@@ -8,4 +8,5 @@ seaborn==0.13.2
 ydata-profiling==4.18.4
 setuptools==80.10.2  # ydata-profiling импортирует pkg_resources, удалённый в setuptools 81+
 ipykernel==7.4.0
+ipywidgets==8.1.9  # нужен ydata-profiling для показа отчёта в ноутбуке (to_notebook_iframe)
 streamlit==1.67.0

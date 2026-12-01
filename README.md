@@ -20,4 +20,4 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements-dev.txt
 ```
 
-Данные загружаются в ноутбуке по ссылке из репозитория курса.
+Данные (`cars_train.csv`, `cars_test.csv`) ноутбук загружает из открытого репозитория курса [Murcha1990/MLDS_ML_2022](https://github.com/Murcha1990/MLDS_ML_2022/tree/main/Hometasks/HT1).
