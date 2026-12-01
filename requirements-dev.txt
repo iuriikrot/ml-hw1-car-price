@@ -1,5 +1,5 @@
 # Окружение для ноутбука с экспериментами (Python 3.12).
-# Зависимости Streamlit-приложения будут вынесены в requirements.txt.
+# Зависимости Streamlit-приложения отдельно, в requirements.txt.
 numpy==2.3.5
 pandas==2.3.3
 scikit-learn==1.9.1
